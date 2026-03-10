@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+
+.divSection{
+     background-image: url("../src//assets/Rectangle\ 47.svg");
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+     height: 750px;
+     padding-top: 25px;
+}
